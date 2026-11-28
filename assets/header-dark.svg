@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Won Byeong-seon, backend developer building for education">
+  <title>Won Byeong-seon, backend developer building for education</title>
+  <defs>
+    <radialGradient id="fade" cx="30%" cy="50%" r="75%">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask"><rect width="1200" height="320" fill="url(#fade)"/></mask>
+    <clipPath id="typeClip">
+      <rect x="96" y="188" width="0" height="36">
+        <animate attributeName="width" begin="1.4s" dur="2.25s" values="0.0;13.2;26.4;39.6;52.8;66.0;79.2;92.4;105.6;118.8;132.0;145.2;158.4;171.6;184.8;198.0;211.2;224.4;237.6;250.8;264.0;277.2;290.4;303.6;316.8;330.0;343.2;356.4;369.6;382.8;396.0;409.2;422.4;435.6;448.8;462.0;475.2;488.4;501.6;514.8;528.0;541.2" keyTimes="0.0;0.0244;0.0488;0.0732;0.0976;0.122;0.1463;0.1707;0.1951;0.2195;0.2439;0.2683;0.2927;0.3171;0.3415;0.3659;0.3902;0.4146;0.439;0.4634;0.4878;0.5122;0.5366;0.561;0.5854;0.6098;0.6341;0.6585;0.6829;0.7073;0.7317;0.7561;0.7805;0.8049;0.8293;0.8537;0.878;0.9024;0.9268;0.9512;0.9756;1.0" calcMode="discrete" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <style>
+    .grid line { stroke:#1A2130; stroke-width:1; opacity:0; animation:fadeIn 1.2s ease-out forwards; }
+    .label { font:500 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; fill:#7C8594; letter-spacing:3px; opacity:0; animation:rise .8s .1s cubic-bezier(.2,.7,.2,1) forwards; }
+    .name { font:650 64px -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; fill:#F2F4F7; letter-spacing:-1.8px; opacity:0; animation:rise .9s .35s cubic-bezier(.2,.7,.2,1) forwards; }
+    .type { font:400 22px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; fill:#C9CED6; }
+    .prompt { font:400 22px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; fill:#E8B04B; opacity:0; animation:fadeIn .3s 1.2s forwards; }
+    .cursor { fill:#E8B04B; opacity:0; animation:fadeIn .1s 1.2s forwards, blink 1.05s 1.2s steps(1) infinite; }
+    .rule { stroke:#E8B04B; stroke-width:2; stroke-dasharray:64; stroke-dashoffset:64; animation:draw .7s .2s cubic-bezier(.2,.7,.2,1) forwards; }
+    .status { font:500 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; fill:#5B6472; letter-spacing:.5px; opacity:0; animation:fadeIn .8s 2.2s forwards; }
+    .dot { fill:#E8B04B; }
+    .pulse { fill:none; stroke:#E8B04B; stroke-width:1.5; opacity:0; transform-origin:1003px 72px; animation:pulse 2.4s 2.2s ease-out infinite; }
+    @keyframes fadeIn { to { opacity:1; } }
+    @keyframes rise { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+    @keyframes draw { to { stroke-dashoffset:0; } }
+    @keyframes blink { 0% { opacity:1; } 50% { opacity:0; } }
+    @keyframes pulse { 0% { opacity:.8; transform:scale(1); } 100% { opacity:0; transform:scale(3); } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation:none !important; opacity:1 !important; stroke-dashoffset:0 !important; }
+      .pulse { opacity:0 !important; }
+    }
+  </style>
+
+  <rect width="1200" height="320" fill="#0B0F17"/>
+  <g class="grid" mask="url(#gridMask)">
+    <line x1="0" y1="0" x2="0" y2="320" style="animation-delay:0.00s"/><line x1="60" y1="0" x2="60" y2="320" style="animation-delay:0.03s"/><line x1="120" y1="0" x2="120" y2="320" style="animation-delay:0.06s"/><line x1="180" y1="0" x2="180" y2="320" style="animation-delay:0.09s"/><line x1="240" y1="0" x2="240" y2="320" style="animation-delay:0.12s"/><line x1="300" y1="0" x2="300" y2="320" style="animation-delay:0.15s"/><line x1="360" y1="0" x2="360" y2="320" style="animation-delay:0.18s"/><line x1="420" y1="0" x2="420" y2="320" style="animation-delay:0.21s"/><line x1="480" y1="0" x2="480" y2="320" style="animation-delay:0.24s"/><line x1="540" y1="0" x2="540" y2="320" style="animation-delay:0.27s"/><line x1="600" y1="0" x2="600" y2="320" style="animation-delay:0.30s"/><line x1="660" y1="0" x2="660" y2="320" style="animation-delay:0.33s"/><line x1="720" y1="0" x2="720" y2="320" style="animation-delay:0.36s"/><line x1="780" y1="0" x2="780" y2="320" style="animation-delay:0.39s"/><line x1="840" y1="0" x2="840" y2="320" style="animation-delay:0.42s"/><line x1="900" y1="0" x2="900" y2="320" style="animation-delay:0.45s"/><line x1="960" y1="0" x2="960" y2="320" style="animation-delay:0.48s"/><line x1="1020" y1="0" x2="1020" y2="320" style="animation-delay:0.51s"/><line x1="1080" y1="0" x2="1080" y2="320" style="animation-delay:0.54s"/><line x1="1140" y1="0" x2="1140" y2="320" style="animation-delay:0.57s"/><line x1="1200" y1="0" x2="1200" y2="320" style="animation-delay:0.60s"/><line x1="0" y1="0" x2="1200" y2="0" style="animation-delay:0.00s"/><line x1="0" y1="60" x2="1200" y2="60" style="animation-delay:0.05s"/><line x1="0" y1="120" x2="1200" y2="120" style="animation-delay:0.10s"/><line x1="0" y1="180" x2="1200" y2="180" style="animation-delay:0.15s"/><line x1="0" y1="240" x2="1200" y2="240" style="animation-delay:0.20s"/><line x1="0" y1="300" x2="1200" y2="300" style="animation-delay:0.25s"/>
+  </g>
+
+  <line class="rule" x1="96" y1="84" x2="160" y2="84"/>
+  <text class="label" x="176" y="89">PORTFOLIO · 2026</text>
+
+  <text class="name" x="92" y="160">Won Byeong-seon</text>
+
+  <text class="prompt" x="66" y="214">&gt;</text>
+  <g clip-path="url(#typeClip)">
+    <text class="type" x="96" y="214" textLength="541.2" lengthAdjust="spacingAndGlyphs">backend developer, building for education</text>
+  </g>
+  <rect class="cursor" x="96" y="195" width="11" height="24">
+    <animate attributeName="x" begin="1.4s" dur="2.25s" values="96.0;109.2;122.4;135.6;148.8;162.0;175.2;188.4;201.6;214.8;228.0;241.2;254.4;267.6;280.8;294.0;307.2;320.4;333.6;346.8;360.0;373.2;386.4;399.6;412.8;426.0;439.2;452.4;465.6;478.8;492.0;505.2;518.4;531.6;544.8;558.0;571.2;584.4;597.6;610.8;624.0;637.2" keyTimes="0.0;0.0244;0.0488;0.0732;0.0976;0.122;0.1463;0.1707;0.1951;0.2195;0.2439;0.2683;0.2927;0.3171;0.3415;0.3659;0.3902;0.4146;0.439;0.4634;0.4878;0.5122;0.5366;0.561;0.5854;0.6098;0.6341;0.6585;0.6829;0.7073;0.7317;0.7561;0.7805;0.8049;0.8293;0.8537;0.878;0.9024;0.9268;0.9512;0.9756;1.0" calcMode="discrete" fill="freeze"/>
+  </rect>
+
+  <circle class="pulse" cx="1003" cy="72" r="4"/>
+  <circle class="dot" cx="1003" cy="72" r="4"/>
+  <text class="status" x="1018" y="77">open to work</text>
+
+  <text class="status" x="96" y="270">education × technology</text>
+</svg>
