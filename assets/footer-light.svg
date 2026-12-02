@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="100" viewBox="0 0 840 100" role="img" aria-label="선생님을 위한 작은 도구를 만듭니다.">
+  <title>선생님을 위한 작은 도구를 만듭니다.</title>
+  <style>
+    .msg { font:600 20px Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif; fill:#111418; opacity:0; animation:rise .7s .2s cubic-bezier(.2,.7,.2,1) forwards; }
+    .sub { font:400 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; fill:#6B7280; opacity:0; animation:fade .7s .7s forwards; }
+    .rule { stroke:#B7791F; stroke-width:2; stroke-dasharray:48; stroke-dashoffset:48; animation:draw .6s .1s ease-out forwards; }
+
+    @keyframes rise { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:none; } }
+    @keyframes fade { to { opacity:1; } }
+    @keyframes draw { to { stroke-dashoffset:0; } }
+    @keyframes pulse { 0% { opacity:.7; transform:scale(1); } 100% { opacity:0; transform:scale(3.2); } }
+    @keyframes pop { 0% { transform:scale(0); } 70% { transform:scale(1.25); } 100% { transform:scale(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation:none !important; opacity:1 !important; stroke-dashoffset:0 !important; transform:none !important; }
+      .pulse { opacity:0 !important; }
+    }
+  </style>
+  <line class="rule" x1="396.0" y1="14" x2="444.0" y2="14"/>
+  <text class="msg" x="420.0" y="58" text-anchor="middle">선생님을 위한 작은 도구를 만듭니다.</text>
+  <text class="sub" x="420.0" y="86" text-anchor="middle">ybs8624@naver.com · © 2026 Won Byeong-seon</text>
+</svg>

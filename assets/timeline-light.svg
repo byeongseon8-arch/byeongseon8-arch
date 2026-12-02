@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="116" viewBox="0 0 840 116" role="img" aria-label="2023 무극중학교 역사 교사: 교실에서 학생의 하루를 보다 / 2024 더나은내일교육연구소: 학생 심리와 학교생활 연구 / 2026 풀스택 개발자 양성과정: 공공데이터 융합 · 864시간 수료 / NOW 서비스 5개 운영: 교사·학생·지역을 위한 도구">
+  <title>2023 무극중학교 역사 교사: 교실에서 학생의 하루를 보다 / 2024 더나은내일교육연구소: 학생 심리와 학교생활 연구 / 2026 풀스택 개발자 양성과정: 공공데이터 융합 · 864시간 수료 / NOW 서비스 5개 운영: 교사·학생·지역을 위한 도구</title>
+  <style>
+    .base { stroke:#E3E5E8; stroke-width:1; }
+    .rule { stroke:#B7791F; stroke-width:2; stroke-dasharray:840; stroke-dashoffset:840; animation:draw 2.4s .2s cubic-bezier(.65,0,.35,1) forwards; }
+    .yr { font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; fill:#B7791F; letter-spacing:1px; }
+    .ti { font:700 17px Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif; fill:#111418; }
+    .de { font:400 13px Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif; fill:#6B7280; }
+    .node { fill:#B7791F; transform:scale(0); }
+    .ring { fill:none; stroke:#B7791F; stroke-width:1.2; opacity:0; }
+    .item { opacity:0; }
+
+    @keyframes rise { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:none; } }
+    @keyframes fade { to { opacity:1; } }
+    @keyframes draw { to { stroke-dashoffset:0; } }
+    @keyframes pulse { 0% { opacity:.7; transform:scale(1); } 100% { opacity:0; transform:scale(3.2); } }
+    @keyframes pop { 0% { transform:scale(0); } 70% { transform:scale(1.25); } 100% { transform:scale(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation:none !important; opacity:1 !important; stroke-dashoffset:0 !important; transform:none !important; }
+      .pulse { opacity:0 !important; }
+    }
+  </style>
+  <line class="base" x1="0" y1="40" x2="840" y2="40"/>
+  <line class="rule" x1="0" y1="40" x2="840" y2="40"/>
+  <circle class="node" cx="10" cy="40" r="5" style="transform-origin:10px 40px;animation:pop .45s 0.35s forwards"/>
+  <g class="item" style="animation:rise .6s 0.45s cubic-bezier(.2,.7,.2,1) forwards">
+    <text class="yr" x="6" y="18">2023</text>
+    <text class="ti" x="6" y="78">무극중학교 역사 교사</text>
+    <text class="de" x="6" y="102">교실에서 학생의 하루를 보다</text>
+  </g>
+  <circle class="node" cx="220" cy="40" r="5" style="transform-origin:220px 40px;animation:pop .45s 0.95s forwards"/>
+  <g class="item" style="animation:rise .6s 1.05s cubic-bezier(.2,.7,.2,1) forwards">
+    <text class="yr" x="216" y="18">2024</text>
+    <text class="ti" x="216" y="78">더나은내일교육연구소</text>
+    <text class="de" x="216" y="102">학생 심리와 학교생활 연구</text>
+  </g>
+  <circle class="node" cx="430" cy="40" r="5" style="transform-origin:430px 40px;animation:pop .45s 1.55s forwards"/>
+  <g class="item" style="animation:rise .6s 1.65s cubic-bezier(.2,.7,.2,1) forwards">
+    <text class="yr" x="426" y="18">2026</text>
+    <text class="ti" x="426" y="78">풀스택 개발자 양성과정</text>
+    <text class="de" x="426" y="102">공공데이터 융합 · 864시간 수료</text>
+  </g>
+  <circle class="node" cx="640" cy="40" r="5" style="transform-origin:640px 40px;animation:pop .45s 2.15s forwards"/>
+  <circle class="ring pulse" cx="640" cy="40" r="5" style="transform-origin:640px 40px;animation:pulse 2.6s 2.75s ease-out infinite"/>
+  <g class="item" style="animation:rise .6s 2.25s cubic-bezier(.2,.7,.2,1) forwards">
+    <text class="yr" x="636" y="18">NOW</text>
+    <text class="ti" x="636" y="78">서비스 5개 운영</text>
+    <text class="de" x="636" y="102">교사·학생·지역을 위한 도구</text>
+  </g>
+</svg>

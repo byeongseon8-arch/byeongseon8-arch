@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="84" viewBox="0 0 840 84" role="img" aria-label="03 생기부 도우미 — 운영 중 — record.teacher.me.kr">
+  <title>03 생기부 도우미 — 운영 중 — record.teacher.me.kr</title>
+  <style>
+    .num { font:500 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; fill:#6B7280; opacity:0; animation:fade .4s forwards; }
+    .name { font:700 24px Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif; fill:#111418; letter-spacing:-.3px; opacity:0; animation:rise .6s .08s cubic-bezier(.2,.7,.2,1) forwards; }
+    .url { font:400 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; fill:#B7791F; opacity:0; animation:fade .5s .35s forwards; }
+    .st { font:500 13px Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif; fill:#6B7280; opacity:0; animation:fade .5s .45s forwards; }
+    .dot { fill:#B7791F; stroke:#B7791F; stroke-width:1.5; transform-origin:766px 27px; transform:scale(0); animation:pop .45s .4s forwards; }
+    .pulse { fill:none; stroke:#B7791F; stroke-width:1.2; opacity:0; transform-origin:766px 27px; animation:pulse 2.6s 1s ease-out infinite; }
+    .base { stroke:#E3E5E8; stroke-width:1; stroke-dasharray:840; stroke-dashoffset:840; animation:draw 1s .1s cubic-bezier(.65,0,.35,1) forwards; }
+
+    @keyframes rise { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:none; } }
+    @keyframes fade { to { opacity:1; } }
+    @keyframes draw { to { stroke-dashoffset:0; } }
+    @keyframes pulse { 0% { opacity:.7; transform:scale(1); } 100% { opacity:0; transform:scale(3.2); } }
+    @keyframes pop { 0% { transform:scale(0); } 70% { transform:scale(1.25); } 100% { transform:scale(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation:none !important; opacity:1 !important; stroke-dashoffset:0 !important; transform:none !important; }
+      .pulse { opacity:0 !important; }
+    }
+  </style>
+  <text class="num" x="0" y="34">03</text>
+  <text class="name" x="40" y="35">생기부 도우미</text>
+  <text class="url" x="40" y="62">record.teacher.me.kr ↗</text>
+  <circle class="pulse" cx="766" cy="27" r="4"/>
+  <circle class="dot" cx="766" cy="27" r="4"/>
+  <text class="st" x="840" y="32" text-anchor="end">운영 중</text>
+  <line class="base" x1="0" y1="81" x2="840" y2="81"/>
+</svg>
